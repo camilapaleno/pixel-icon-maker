@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pixel-icon-maker/static/css/main.1681f8ad.css",
+    "main.js": "/pixel-icon-maker/static/js/main.43799bc2.js",
+    "static/js/453.1e82dd97.chunk.js": "/pixel-icon-maker/static/js/453.1e82dd97.chunk.js",
+    "index.html": "/pixel-icon-maker/index.html",
+    "main.1681f8ad.css.map": "/pixel-icon-maker/static/css/main.1681f8ad.css.map",
+    "main.43799bc2.js.map": "/pixel-icon-maker/static/js/main.43799bc2.js.map",
+    "453.1e82dd97.chunk.js.map": "/pixel-icon-maker/static/js/453.1e82dd97.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1681f8ad.css",
+    "static/js/main.43799bc2.js"
+  ]
+}
